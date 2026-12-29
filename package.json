@@ -1,0 +1,15 @@
+{
+  "name": "n8n-multi-agent-support-replies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Triages support email, looks up orders and payments, drafts a checked reply and learns from what the team sends.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "luxon": "^3.7.2"
+  }
+}
